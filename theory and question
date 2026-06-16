@@ -1,0 +1,81 @@
+Key Topics Covered:
+
+Why Data Centers Failed:
+
+High upfront costs, slow scaling, hardware failures, and 24/7 team requirements
+
+Adding/replacing hardware was time-consuming and costly
+
+What is Cloud Computing:
+
+Accessing someone else's infrastructure over the internet
+
+Major providers: AWS, GCP (Google Cloud), Azure, Oracle, IBM, Alibaba
+
+Types of Cloud:
+
+Public, Private, Hybrid, Community cloud
+Cloud Service Models:
+
+IaaS – VM + OS (e.g., EC2 on AWS, Compute Engine on GCP)
+
+PaaS – VM + OS + Docker installed
+
+SaaS – Ready-made application (container running)
+
+FaaS – Function as a Service (e.g., AWS Lambda)
+
+CaaS – Container as a Service (Docker + Kubernetes)
+
+Practical Demo on GCP:
+
+Created a project, launched a VM (Ubuntu 24.04 LTS, E2 medium)
+
+Connected via SSH (port 22), ran Linux commands: uname -a, top, free -h, df -h
+
+Installed Docker, ran a Windows 11 emulator container on port 3000
+
+Sample Interview Questions:
+
+
+1. What is cloud computing?
+It means renting someone else's computers and storage over the internet. Instead of buying physical servers, 
+you pay for what you use from top providers like AWS, Google Cloud (GCP), and Azure.
+
+
+2. What is the difference between IaaS, PaaS, and SaaS?
+IaaS (Infrastructure as a Service): You rent the basic computer and operating system. You control everything else.
+(Example: AWS EC2)
+PaaS (Platform as a Service): You get the computer plus tools to run your code. You do not worry about setup. 
+(Example: Heroku)
+SaaS (Software as a Service): A ready-made app that you just use. (Example: Google Drive)
+
+
+3. What is EC2? What does "Elastic" mean?
+EC2 stands for Elastic Compute Cloud. It is a virtual computer inside AWS. Elastic means it can automatically grow or 
+shrink based on how much website traffic you have.
+
+
+4. What is virtualization and what is a hypervisor?
+Virtualization is the trick that lets one physical computer act like many separate computers.
+A hypervisor is the special software that makes this happen by splitting up the hardware resources.
+
+
+5. What is SSH and which port does it use?
+SSH stands for Secure Shell. It is a safe way to log into a remote computer over the internet using a command line.
+It uses Port 22 by default.
+
+
+6. What is Docker and when do you need Kubernetes?
+Docker packs your app and everything it needs into a neat little box called a container so it runs anywhere.
+You need Kubernetes when you have hundreds of Docker containers and need a tool to manage, scale, and fix them automatically.
+
+
+7. What is the difference between public IP and private IP?
+Public IP: The address the whole world uses to find you on the internet.
+Private IP: A secret address used only for computers to talk to each other inside the same local network.
+
+
+8. What is LTS in Ubuntu? Why prefer it?
+LTS stands for Long Term Support. Ubuntu promises to keep this version safe with free security updates for 5 years.
+Companies prefer it because it is stable and does not change unexpectedly.
