@@ -3,7 +3,7 @@ apt-get update
 apt install docker.io
 -y
 docker run -d --restart unless-stopped --name win11react -p 3000:3000 blueedge/win11react:latest
-docker run -it -d -p 8080:8080 --name Sudjenkins jenkins/jenkins:latest
+docker run -it -d -p 8080:8080 --name Srinivasjnkin jenkins/jenkins:latest
 
 ================
 This Docker command runs a virtual version of Windows 11 inside a container. It uses a website project called "Windows 11 in React" and makes it viewable in your web browser. [1, 2] 
